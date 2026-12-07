@@ -52,7 +52,6 @@ document.addEventListener('DOMContentLoaded', () => {
   form.addEventListener('submit', (e) => {
     let isValid = true;
 
-    // Validate First Name
     if (firstName.value.trim() === '') {
       showError(firstName, firstNameError, true);
       isValid = false;
@@ -60,7 +59,6 @@ document.addEventListener('DOMContentLoaded', () => {
       showError(firstName, firstNameError, false);
     }
 
-    // Validate Last Name (Required by Salesforce Lead object)
     if (lastName.value.trim() === '') {
       showError(lastName, lastNameError, true);
       isValid = false;
@@ -68,7 +66,6 @@ document.addEventListener('DOMContentLoaded', () => {
       showError(lastName, lastNameError, false);
     }
 
-    // Validate Email
     if (!isValidEmail(email.value.trim())) {
       showError(email, emailError, true);
       isValid = false;
@@ -76,7 +73,6 @@ document.addEventListener('DOMContentLoaded', () => {
       showError(email, emailError, false);
     }
 
-    // Validate Enquiry Reason
     if (enquiryReason.value.trim() === '') {
       showError(enquiryReason, reasonError, true);
       isValid = false;
@@ -101,5 +97,11 @@ document.addEventListener('DOMContentLoaded', () => {
         errorDiv.style.display = 'none';
       }
     });
+  });
+
+  // Reset the button if the visitor comes back via the browser Back button
+  window.addEventListener('pageshow', () => {
+    submitBtn.textContent = 'Send Message';
+    submitBtn.disabled = false;
   });
 });
