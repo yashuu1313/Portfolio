@@ -123,49 +123,52 @@
           <p>Open to Manual QA / Software Tester roles. Drop a message below.</p>
         </div>
 
-        <form id="webToLeadForm" action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00DdL000016A713" method="POST" novalidate>
-          
-          <!-- Required Salesforce Hidden Fields -->
-          <input type="hidden" name="oid" value="00DdL000016A713">
-          <input type="hidden" name="retURL" value="https://yashuu1313.github.io/Portfolio/">
-          <input type="hidden" id="lead_source" name="lead_source" value="Web">
+     <form id="webToLeadForm" action="https://salesforce.com" method="POST" novalidate>
+  
+  <!-- Required Salesforce Hidden Fields -->
+  <input type="hidden" name="oid" value="00DdL000016A713">
+  <input type="hidden" name="retURL" value="https://github.io">
+  <input type="hidden" id="lead_source" name="lead_source" value="Web">
+  <input type="hidden" name="company" value="Portfolio Visitor">
 
-          <div class="form-row">
-            <div class="form-group">
-              <label for="first_name">First Name *</label>
-              <input id="first_name" maxlength="40" name="first_name" type="text" placeholder="Jane" required>
-              <div class="error-msg" id="firstNameError">Please enter your first name.</div>
-            </div>
+  <!-- Active Debugging Elements (Comment these out once Lead creation works) -->
+  <input type="hidden" name="debug" value="1">
+  <input type="hidden" name="debugEmail" value="yashvyas525@gmail.com">
 
-            <div class="form-group">
-              <label for="last_name">Last Name *</label>
-              <input id="last_name" maxlength="80" name="last_name" type="text" placeholder="Doe" required>
-              <div class="error-msg" id="lastNameError">Please enter your last name.</div>
-            </div>
-          </div>
+  <div class="form-row">
+    <div class="form-group">
+      <label for="first_name">First Name *</label>
+      <input id="first_name" maxlength="40" name="first_name" type="text" placeholder="Jane" required>
+      <div class="error-msg" id="firstNameError">Please enter your first name.</div>
+    </div>
 
-          <div class="form-group">
-            <label for="email">Email *</label>
-            <input id="email" maxlength="80" name="email" type="email" placeholder="jane.doe@example.com" required>
-            <div class="error-msg" id="emailError">Please enter a valid email address.</div>
-          </div>
+    <div class="form-group">
+      <label for="last_name">Last Name *</label>
+      <input id="last_name" maxlength="80" name="last_name" type="text" placeholder="Doe" required>
+      <div class="error-msg" id="lastNameError">Please enter your last name.</div>
+    </div>
+  </div>
 
-          <div class="form-group">
-            <label for="city">City</label>
-            <input id="city" maxlength="40" name="city" type="text" placeholder="Jaipur">
-          </div>
+  <div class="form-group">
+    <label for="email">Email *</label>
+    <input id="email" maxlength="80" name="email" type="email" placeholder="jane.doe@example.com" required>
+    <div class="error-msg" id="emailError">Please enter a valid email address.</div>
+  </div>
 
-          <div class="form-group">
-            <label for="00NdL00002iWSI9">Enquiry Reason *</label>
-            <input id="00NdL00002iWSI9" maxlength="50" name="00NdL00002iWSI9" type="text" placeholder="e.g., Manual QA Opening, Interview" required>
-            <div class="error-msg" id="reasonError">Please enter your enquiry reason (max 50 characters).</div>
-          </div>
+  <div class="form-group">
+    <label for="city">City</label>
+    <input id="city" maxlength="40" name="city" type="text" placeholder="Jaipur">
+  </div>
 
-          <button type="submit" name="submit" id="submitBtn">Send Message</button>
-        </form>
-      </div>
-    </section>
-  </main>
+  <div class="form-group">
+    <label for="00NdL00002iWSI9">Enquiry Reason *</label>
+    <input id="00NdL00002iWSI9" maxlength="50" name="00NdL00002iWSI9" type="text" placeholder="e.g., Manual QA Opening, Interview" required>
+    <div class="error-msg" id="reasonError">Please enter your enquiry reason (max 50 characters).</div>
+  </div>
+
+  <button type="submit" name="submit" id="submitBtn">Send Message</button>
+</form>
+
 
   <footer>
     <p>&copy; 2026 Yash Vyas</p>
