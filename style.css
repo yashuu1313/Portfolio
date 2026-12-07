@@ -1,5 +1,41 @@
-<ul class="contact-list">
-  <li><a href="mailto:yashvyas525@gmail.com">yashvyas525@gmail.com</a></li>
-  <li><a href="https://linkedin.com" target="_blank" rel="noopener">https://linkedin.com</a></li>
-  <li><a href="https://github.com" target="_blank" rel="noopener">https://github.com</a></li>
-</ul>
+/* Contact links */
+.contact-list { list-style: none; padding: 0; margin: 16px 0 32px; display: grid; gap: 8px; }
+.contact-list a { text-decoration: none; font-weight: 600; }
+.contact-list a:hover { text-decoration: underline; }
+
+/* Contact form */
+.contact-container { max-width: 560px; }
+.contact-header p { margin: 4px 0 20px; }
+
+#webToLeadForm { display: block; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+.form-group label { font-weight: 600; font-size: 0.9rem; }
+.form-group input {
+  padding: 10px 12px;
+  border: 1px solid #c9ced6;
+  border-radius: 8px;
+  font: inherit;
+  background: #fff;
+  color: #111;
+}
+.form-group input:focus { outline: 2px solid #3b6fe0; border-color: transparent; }
+.error-msg { display: none; color: #c62828; font-size: 0.85rem; }
+.input-error { border-color: #c62828 !important; }
+
+#submitBtn {
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 8px;
+  background: #3b6fe0;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+#submitBtn:hover { background: #2f5bc0; }
+#submitBtn:disabled { opacity: 0.7; cursor: not-allowed; }
+
+@media (max-width: 600px) {
+  .form-row { grid-template-columns: 1fr; }
+}
