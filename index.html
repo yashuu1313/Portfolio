@@ -1,104 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yash Vyas | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yash Vyas | Software Tester (Fresher)</title>
+<meta name="description" content="Yash Vyas, fresher software tester with manual testing, Selenium automation, API testing with Postman and a Salesforce background.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <nav>
-            <h2 class="logo">Yash Vyas</h2>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<header class="site-header">
+  <nav>
+    <a class="logo" href="#top">Yash Vyas</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-    <section class="hero">
-        <h1>Hi, I'm <span>Yash Vyas</span></h1>
-        <p>Software Tester (Fresher) | Manual and Automation Testing | Salesforce</p>
-    </section>
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>I test software the way users actually use it.</h1>
+      <p class="lead">Fresher software tester with a Salesforce background. I design test cases that go beyond the happy path, write defect reports a developer can act on, and automate tests with Selenium and Postman.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="mailto:yashvyas525@gmail.com">Email me</a>
+      </div>
+      <p class="status">Open to Software Tester and QA roles, including Salesforce testing. MCA graduate, 2026.</p>
+    </div>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I am an MCA graduate (2026) from Jaipur, starting my career in software testing,
-            with a focus on Salesforce testing. I test websites by hand, automate tests with
-            Selenium and Java, and check APIs with Postman. I also have hands-on Salesforce
-            experience, with 50,000+ Trailhead points and 80+ badges.
-            I like finding problems before the user does.
-        </p>
-    </section>
+    <article class="bug" aria-label="Sample defect report">
+      <header>
+        <p class="bug-meta">Defect from my e-commerce testing project</p>
+        <h2>Duplicate accounts created through case-sensitive emails</h2>
+        <p class="bug-module">Module: Registration</p>
+      </header>
+      <div class="tabs" role="tablist" aria-label="Defect report sections">
+        <button role="tab" aria-selected="true" aria-controls="panel-steps" id="tab-steps">Steps</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-expected" id="tab-expected" tabindex="-1">Expected</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-actual" id="tab-actual" tabindex="-1">Actual</button>
+      </div>
+      <div class="panel" id="panel-steps" role="tabpanel" aria-labelledby="tab-steps">
+        <ol>
+          <li>Register with <code>user@example.com</code>.</li>
+          <li>Log out and open the registration page again.</li>
+          <li>Register with <code>USER@example.com</code>.</li>
+        </ol>
+      </div>
+      <div class="panel" id="panel-expected" role="tabpanel" aria-labelledby="tab-expected" hidden>
+        <p>The second registration is rejected because the email already exists.</p>
+      </div>
+      <div class="panel" id="panel-actual" role="tabpanel" aria-labelledby="tab-actual" hidden>
+        <p>A second account is created. The same person now has two accounts.</p>
+      </div>
+      <p class="bug-note">Every report I write has steps, expected vs actual result, severity, priority and a screenshot.</p>
+    </article>
+  </section>
 
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>Manual Testing: test cases, bug reports, boundary value analysis, equivalence partitioning</li>
-            <li>Automation Testing: Selenium WebDriver, Java, TestNG, Maven, Page Object Model</li>
-            <li>API Testing: Postman, HTTP methods, status codes, JSON</li>
-            <li>Salesforce: custom objects, validation rules, flows, reports and dashboards</li>
-            <li>Tools: Git, GitHub, Eclipse, Google Sheets, Chrome DevTools</li>
-            <li>Basics: Core Java, SQL, HTML, CSS</li>
-        </ul>
-    </section>
+  <section id="about">
+    <h2>About</h2>
+    <p>I started in Salesforce, building flows, validation rules, security models and reports. That taught me to ask how a system is supposed to behave and where it can fail. I'm now applying that mindset to software testing, both by hand and with automation.</p>
+    <p>I haven't worked in a company yet, so my practice comes from self-directed projects and learning. I'm looking for a team where I can learn from real projects and take ownership of the quality of what I test.</p>
+  </section>
 
-    <section id="projects">
-        <h2>Projects</h2>
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div><dt>Testing</dt><dd>Black-box, functional, smoke and regression testing. Positive and negative testing.</dd></div>
+      <div><dt>Test design</dt><dd>Requirement analysis, test scenarios and cases, boundary value analysis, equivalence partitioning, error guessing.</dd></div>
+      <div><dt>Automation</dt><dd>Selenium WebDriver with Java, TestNG, Maven and the Page Object Model.</dd></div>
+      <div><dt>API testing</dt><dd>Postman collections, environments and test scripts. HTTP methods, status codes, headers and JSON.</dd></div>
+      <div><dt>Process</dt><dd>SDLC, STLC, test execution, defect life cycle, defect reporting, severity and priority.</dd></div>
+      <div><dt>Tools</dt><dd>Postman, Eclipse, Chrome DevTools, Google Sheets, Git and GitHub.</dd></div>
+      <div><dt>Salesforce</dt><dd>Custom objects, validation rules, record-triggered and screen flows, reports and dashboards.</dd></div>
+      <div><dt>Supporting</dt><dd>SQL basics for data checks, core Java basics, HTML and CSS.</dd></div>
+    </dl>
+  </section>
 
-        <div class="project">
-            <h3>E-commerce Website Testing (Manual QA)</h3>
-            <p>
-                Tested an online shopping website. No requirements were given, so I wrote them myself.
-                Wrote and ran 62 test cases (53 passed, 9 failed) and reported 7 bugs with steps,
-                severity and screenshots.
-            </p>
-            <a href="https://github.com/yashuu1313/ecommerce-project" target="_blank">View on GitHub</a>
-        </div>
+  <section id="projects">
+    <h2>Projects</h2>
 
-        <div class="project">
-            <h3>Selenium Automation Framework (Java, TestNG, Maven)</h3>
-            <p>
-                Built a Page Object Model framework for the SauceDemo website, with data-driven tests,
-                smoke and regression groups, logging, and automatic screenshots when a test fails.
-            </p>
-            <a href="https://github.com/yashuu1313/selenium-automation-framework" target="_blank">View on GitHub</a>
-        </div>
+    <article class="project featured">
+      <h3>E-commerce Web Application Testing</h3>
+      <p class="tag">Manual QA</p>
+      <p>No requirements were published, so I wrote my own and linked the 62 test cases to them. I tested Login, Registration, Products, Reviews, Cart and Checkout with positive, negative and boundary cases (53 passed, 9 failed), and reported 7 defects with steps, expected vs actual results, severity and screenshots.</p>
+      <p class="tools">Google Sheets, GitHub, Chrome DevTools</p>
+      <a href="https://github.com/yashuu1313/ecommerce-project" target="_blank" rel="noopener">View test documentation on GitHub</a>
+    </article>
 
-        <div class="project">
-            <h3>API Testing with Postman (DummyJSON)</h3>
-            <p>
-                Wrote 16 API test cases for products, login and cart, including negative cases.
-                Built a Postman collection with 47 automated checks, run with Collection Runner.
-            </p>
-            <a href="https://github.com/yashuu1313/dummyjson-api-testing" target="_blank">View on GitHub</a>
-        </div>
+    <article class="project">
+      <h3>Selenium Automation Framework</h3>
+      <p class="tag">Automation</p>
+      <p>A Page Object Model framework for the SauceDemo website with reusable base classes and explicit waits. It automates login, cart, sorting, alerts, iframes, multiple windows, file upload and download, with data-driven tests, smoke and regression groups, logging, and automatic screenshots when a test fails.</p>
+      <p class="tools">Java, Selenium WebDriver, TestNG, Maven, Log4j2</p>
+      <a href="https://github.com/yashuu1313/selenium-automation-framework" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
 
-        <div class="project">
-            <h3>Smart Business Operations and Automation Hub (Salesforce)</h3>
-            <p>
-                Built a Salesforce app with custom objects, formula fields, validation rules,
-                record-triggered flows and screen flows, with roles and permission sets for data security.
-            </p>
-        </div>
-    </section>
+    <article class="project">
+      <h3>API Testing with Postman</h3>
+      <p class="tag">API Testing</p>
+      <p>16 test cases for the products, login and cart endpoints of the DummyJSON practice API, including negative cases (400, 401 and 404). A Postman collection with environment variables and 47 automated checks for status code, response data and response time, run with the Collection Runner.</p>
+      <p class="tools">Postman, JSON, HTTP</p>
+      <a href="https://github.com/yashuu1313/dummyjson-api-testing" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: <a href="mailto:yashvyas525@gmail.com">yashvyas525@gmail.com</a></p>
-        <p>GitHub: <a href="https://github.com/yashuu1313" target="_blank">github.com/yashuu1313</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/yash-vyas-72b61b1a4/" target="_blank">linkedin.com/in/yash-vyas-72b61b1a4</a></p>
-    </section>
+    <article class="project">
+      <h3>Smart Business Operations &amp; Automation Hub</h3>
+      <p class="tag">Salesforce</p>
+      <p>Built custom data models with junction relationships, formula fields, validation rules and record-triggered flows. Configured screen flows and a role-based security model using OWD, role hierarchy and permission sets.</p>
+    </article>
+  </section>
 
-    <footer>
-        <p>&copy; 2026 Yash Vyas</p>
-    </footer>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Jaipur, Rajasthan. Happy to talk about software testing and QA openings.</p>
+    <ul class="contact-list">
+      <li><a href="mailto:yashvyas525@gmail.com">yashvyas525@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/yash-vyas-72b61b1a4/" target="_blank" rel="noopener">linkedin.com/in/yash-vyas-72b61b1a4</a></li>
+      <li><a href="https://github.com/yashuu1313" target="_blank" rel="noopener">github.com/yashuu1313</a></li>
+    </ul>
+  </section>
+</main>
 
+<footer>
+  <p>&copy; 2026 Yash Vyas</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
